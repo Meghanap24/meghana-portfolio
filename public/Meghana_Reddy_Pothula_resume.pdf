@@ -1,0 +1,78 @@
+Meghana Reddy Pothula
+Redmond, WA | (913) 238-8034 | meghanapothula.3@gmail.com
+PROFESSIONAL SUMMARY
+Software Development Engineer with 3+ years of experience designing and operating scalable cloud-based and distributed systems
+using Java, Spring Boot, AWS, and Kafka. Experienced in microservices, REST APIs, event-driven architecture, system design,
+CI/CD, automated testing, and production reliability. M.S. in Computer Science with strong foundations in algorithms, multithreading,
+and performance optimization.
+TECHNICAL SKILLS
+Backend & Architecture: Spring Boot, Spring MVC, REST APIs, Microservices, JPA/Hibernate, JDBC, Event-Driven Architecture,
+System Design, Multithreading, Spring Security, OAuth 2.0
+Cloud & Infrastructure: AWS (EC2, S3, Lambda, API Gateway, SNS, SQS, CloudWatch), Docker, Kubernetes, Terraform, Linux/Unix
+DevOps & Observability: Jenkins, Maven, Git, CI/CD, Structured Logging, Monitoring, Metrics, Incident Response, Root Cause
+Analysis
+Testing & Engineering: JUnit 5, Mockito, Postman, Unit/Integration Testing, Code Reviews, Design Reviews, Agile/Scrum, Production Support
+WORK EXPERIENCE
+Software Development Engineer Mar 2026 – Present
+PNC Financial Services - Plano, TX
+• Engineered distributed microservices using Java and Spring Boot for digital banking and transaction workflows processing
+50K+ transactions per day.
+• Defined REST API contracts and modular service boundaries with validation, exception handling, structured logging, and
+reusable components to improve maintainability and diagnosability.
+• Architected event-driven integrations using Apache Kafka for asynchronous transaction processing and resilient communication across distributed services.
+• Optimized SQL queries and backend service interactions, reducing average response time by approximately 20% for frequently
+used API workflows.
+• Drove test quality through TDD, design reviews, and code reviews, implementing unit and integration tests using JUnit 5 and
+Mockito and achieving 85% test coverage on new components.
+• Enabled containerized deployments using Docker and Kubernetes and contributed to CI/CD pipelines for automated build, test,
+and release workflows.
+• Launched Ops Bot integrated with 5+ internal services, automating log and diagnostic collection for 100+ monthly on-call
+tickets and reducing incident triage time by 40%.
+• Automated production support and incident response using Bash and Python, reducing MTTR by 60% and preventing recurring outages through root cause analysis (RCA).
+Java Software Developer Jul 2025 – Feb 2026
+UnitedHealth Group (Optum) - Eden Prairie, MN
+• Built Spring Boot microservices supporting distributed healthcare workflows processing 20K+ requests per day.
+• Designed 5+ REST APIs and service integrations to enable reliable data exchange across application components and downstream systems.
+• Implemented asynchronous processing using RabbitMQ to decouple 4+ service workflows and improve reliability of dataintensive processing.
+• Optimized persistence and data-access components using JPA/Hibernate and SQL, improving reporting-query performance
+by approximately 25%.
+• Accelerated CI/CD pipeline execution by 30% through migration to JUnit 5 and parallel test execution, reducing build and
+validation time.
+• Supported Jenkins and Maven CI/CD pipelines and production deployments, analyzing application logs and service failures
+to resolve 15+ production incidents and prevent recurring issues.
+Java Full Stack Developer May 2021 – Jun 2023
+HCL Technologies - India
+• Engineered modular backend services using Java and Spring Boot, delivering 5+ REST APIs across enterprise application
+modules.
+• Optimized persistence and data-access layers using JDBC, JPA/Hibernate, SQL, and stored procedures, improving frequently
+used database queries by approximately 15%.
+• Refactored 3+ monolithic application components into Spring Boot microservices, improving service modularity, maintainability, and deployment efficiency.
+• Developed multithreaded Java workflows for concurrent processing, improving application scalability and responsiveness under
+parallel workloads.
+• Strengthened release quality through JUnit 5 and Mockito unit and integration testing, maintaining 80%+ test coverage and
+Languages: Java, Python, JavaScript, SQL, C, C++, XML, Rust, Go
+Messaging & Data: Apache Kafka, RabbitMQ, PostgreSQL, MySQL, MongoDB, Redis, OpenSearch
+
+supporting CI workflows using Git, Maven, and Jenkins.
+• Diagnosed and resolved 20+ production defects using application logs and database analysis, improving system reliability and
+supporting production release readiness.
+PROJECTS
+UCM Student Assist Chatbot
+Python, Rasa, FastAPI, JavaScript, HTML
+• Built an AI-powered university support chatbot using Rasa and FastAPI to automate responses to common student queries
+and provide real-time access to university information.
+Concurrent API Reliability & Load Testing Tool
+Java, Multithreading, HTTP, Maven, CSV
+• Developed a concurrent API load-testing utility using Java and ExecutorService to generate parallel HTTP requests and evaluate distributed API behavior under increasing workloads.
+• Measured latency, throughput, success rates, timeouts, and failures using configurable thread pools and generated structured
+reports to identify performance and reliability degradation before release.
+EDUCATION
+University of Central Missouri, Lee’s Summit, MO Aug 2023 – May 2025
+Master of Science in Computer Science
+Advanced Algorithms, Advanced Operating Systems, Cloud Computing, Database Systems
+Kakatiya Institute of Technology and Science, Warangal, India Aug 2018 – May 2022
+Bachelor of Technology in Information Technology
+Data Structures & Algorithms, OOP, Database Management Systems, Computer Networks
+CERTIFICATIONS
+• AWS Certified Developer – Associate
+• Data Analysis using Python – IBM
