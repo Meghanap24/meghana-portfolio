@@ -1,6 +1,6 @@
 import {useState} from "react";
 import type {CSSProperties} from "react";
-import {IC,TAGS,TECH} from "../data";
+import {IC,TAGS,TECH,LINKS} from "../data";
 import {Tag,Concept,Reveal} from "./ui";
 import {VIZ} from "./Visuals";
 export function Impact({d,i}){const[o,setO]=useState(false);
